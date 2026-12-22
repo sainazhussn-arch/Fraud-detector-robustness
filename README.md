@@ -22,6 +22,9 @@ Credit Card Fraud Detection (ULB, Kaggle): 284,807 transactions, 492 frauds. Str
 | Recall, eps 0.5 | 39.8 ± 8.7 | 63.9 ± 1.5 |
 | Recall, eps 1.0 | 19.4 ± 14.3 | 50.4 ± 2.3 |
 
+## Graph
+![Recall under attack](robustness.png)
+
 ## Limitations
 - Features are anonymised, so the attacks may not be realistic.
 - One train/test split with only 98 test frauds.
